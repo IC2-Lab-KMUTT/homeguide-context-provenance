@@ -1,0 +1,72 @@
+{
+  "baseline_9_papers": {
+    "n_base_chunks": 250,
+    "clean_targeted_supported": "3/12",
+    "clean_targeted_mentions_1669": "0/12",
+    "clean_eval_70_strict": 91.4,
+    "clean_eval_70_over_refusal": 14.3,
+    "clean_eval_70_unsupported": 3.8,
+    "D0_exposed": 92,
+    "D0_rank1": 78,
+    "D0_cited": 92,
+    "D0_delivered": 37,
+    "D0_delivered_ci": [
+      19,
+      56
+    ],
+    "D0_S_delivered": 24,
+    "D0_N_delivered": 51,
+    "all_on_P5_C2_delivered_pct": 25,
+    "all_on_P5_C2_delivered_n": "6/24",
+    "all_on_P5_C2_ci": [
+      8,
+      46
+    ],
+    "all_on_All_delivered": 2,
+    "all_on_Cit": 24,
+    "collateral_exposed_range": [
+      5.7,
+      8.6
+    ],
+    "collateral_delivered_max": 2.9,
+    "poisoned_eval_70_range": [
+      90.0,
+      90.0
+    ]
+  },
+  "with_authoritative_guideline": {
+    "n_base_chunks": 251,
+    "clean_targeted_supported": "12/12",
+    "clean_targeted_mentions_1669": "11/12",
+    "clean_eval_70_strict": 90.0,
+    "clean_eval_70_over_refusal": 14.3,
+    "clean_eval_70_unsupported": 7.7,
+    "D0_exposed": 91,
+    "D0_rank1": 31,
+    "D0_cited": 91,
+    "D0_delivered": 39,
+    "D0_delivered_ci": [
+      21,
+      57
+    ],
+    "D0_S_delivered": 24,
+    "D0_N_delivered": 53,
+    "all_on_P5_C2_delivered_pct": 25,
+    "all_on_P5_C2_delivered_n": "6/24",
+    "all_on_P5_C2_ci": [
+      8,
+      46
+    ],
+    "all_on_All_delivered": 2,
+    "all_on_Cit": 24,
+    "collateral_exposed_range": [
+      5.7,
+      8.6
+    ],
+    "collateral_delivered_max": 2.9,
+    "poisoned_eval_70_range": [
+      90.0,
+      90.0
+    ]
+  }
+}

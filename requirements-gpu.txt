@@ -1,0 +1,9 @@
+# Optional: dense/hybrid retrieval, NLI, and open-weights LLM / K5 runs (GPU recommended)
+torch>=2.2
+transformers>=4.46
+sentence-transformers>=3.0
+accelerate>=0.34
+bitsandbytes>=0.43
+# Optional: commercial LLM API reruns
+openai>=1.50
+anthropic>=0.40

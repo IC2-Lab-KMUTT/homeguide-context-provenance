@@ -1,0 +1,1459 @@
+=== PAGE 1 ===
+Autonomous conversational agents for
+loneliness, social isolation, depression,
+and anxiety in older people without
+cognitive impairment: Systematic review
+and meta-analysis
+Yuto Satake1,2
+, Harry Costello1
+, Nimesh Naran3
+, Daiki Ishimaru4
+,
+Manabu Ikeda2 and Robert Howard1
+1Division of Psychiatry, University College London, London, UK; 2Department of Psychiatry, The University of Osaka
+Graduate School of Medicine, Suita, Japan; 3North London NHS Foundation Trust, London, UK and 4Department of
+Medical Technology, The University of Osaka Hospital, Suita, Japan
+Abstract
+Loneliness is a major psychological challenge in older adulthood, contributing to increased
+risks of depression, anxiety, and mortality. Conversational agents – technologies that interact
+with users via natural language – have emerged as potential tools to support psychological
+well-being in later life. This systematic review and meta-analysis evaluated the effects of
+autonomous conversational agents, including robotic and nonrobotic systems, on loneliness,
+as well as social isolation, depression, and anxiety in older people without cognitive impair-
+ment. Seventeen studies with pre–post intervention data were included. Nine used physically
+embodied robots and eight employed nonrobotic agents, such as personal voice assistants,
+chatbots, or screen-based embodied agents. Due to the limited number of high-quality
+comparison studies, all meta-analyses were based on within-group pre–post comparisons.
+Meta-analytic results showed mild to moderate improvements in loneliness (standardized
+mean changes using change score [SMCC] = 0.350, 95% confidence interval [CI]: 0.180–
+0.520) and depression (SMCC = 0.464, 95% CI: 0.327–0.602), with no study reporting
+symptom worsening. No study included validated measures of social isolation, and only
+one assessed anxiety. These findings indicate that conversational agents may offer scalable
+support for older adults’ mental health, with potential especially for reducing loneliness and
+depression. Nonetheless, methodological limitations, including lack of blinded outcome
+assessment, inconsistent reporting, and heterogeneous intervention designs, underscore the
+need for more rigorous research. Advances in large language models may further enhance the
+responsiveness and relevance of these technologies for supporting psychological well-being in
+aging populations.
+Introduction
+Loneliness has been associated with increased risks of mortality and mental health conditions,
+such as depression and anxiety (Holt-Lunstad, 2024; Lee et al., 2021; Santini et al., 2020). With
+advancing age, experience of bereavement, declining health, and reduced income may contribute
+to fewer opportunities for social interaction, leading to increased feelings of isolation (Luhmann
+& Hawkley, 2016). Globally, approximately one in four older people experience social isolation
+(Teo, Cheng, Cheng, Lau, & Lau, 2023), and more than 20% live alone in many countries (Japan
+Cabinet Office, 2024; United Nations, 2020). In response to these concerns, several governments
+have implemented formal initiatives, such as the appointment of Ministers for Loneliness in the
+United Kingdom and Japan, and the World Health Organization established a Commission on
+Social Connection in 2023 (World Health Organization, 2024). These developments underscore
+the urgent need for scalable and accessible interventions to reduce loneliness and support mental
+well-being in later life.
+Against this backdrop, conversational agents – systems that interact with users through natural
+language – have attracted increasing attention (Döring et al., 2022; Teo, Yoong, Chan, & Jiang,
+2025). A wide range of technologies has emerged, including social robots, personal voice assistants
+(PVAs), chatbots, and screen-based embodied agents. These tools hold potential for alleviating
+loneliness and fostering emotional connection, especially among socially isolated older
+adults. Recent advances in large language models (LLMs) have dramatically expanded the cap-
+abilities of conversational agents as a flexible and empathetic talking partner (Guo et al., 2023;
+Psychological Medicine
+www.cambridge.org/psm
+Review Article
+Cite this article: Satake, Y., Costello, H.,
+Naran, N., Ishimaru, D., Ikeda, M., & Howard, R.
+(2026). Autonomous conversational agents for
+loneliness, social isolation, depression,
+and anxiety in older people without
+cognitive impairment: Systematic review
+and meta-analysis. Psychological Medicine, 56,
+e27, 1–12
+https://doi.org/10.1017/S0033291725103073
+Received: 17 May 2025
+Revised: 28 August 2025
+Accepted: 20 December 2025
+Keywords:
+chatbot; loneliness; mental health; personal
+voice assistant; robot
+Corresponding author:
+Yuto Satake;
+Email: y.satake@psy.med.osaka-u.ac.jp
+© The Author(s), 2026. Published by Cambridge
+University Press. This is an Open Access article,
+distributed under the terms of the Creative
+Commons Attribution licence (http://
+creativecommons.org/licenses/by/4.0), which
+permits unrestricted re-use, distribution and
+reproduction, provided the original article is
+properly cited.
+
+=== PAGE 2 ===
+Welivita & Pu, 2024). While limitations such as delayed system
+responses and constrained conversational quality persist, and ethical
+concerns – including privacy and misinformation – remain, both
+domains are the focus of ongoing technological development and
+interdisciplinary debate (Irfan, Kuoppamäki, Hosseini, & Skantze,
+2025).
+Although information-technology interventions (Balki, Hayes,
+& Holland, 2022), social robots (Gasteiger, Loveys, Law, & Broad-
+bent, 2021; Pu, Moyle, Jones, & Todorovic, 2019; Yu, Sommerlad,
+Sakure, & Livingston, 2022), and chatbots (Zhang, Wong, & Bayuo,
+2024) have been reviewed in the context of older-adult care, a
+comprehensive synthesis that spans both robotic and nonrobotic
+autonomous conversational agents is still lacking. This gap com-
+plicates the design of next-generation, LLM-enabled agents aimed
+at reducing loneliness in community-dwelling older adults without
+dementia. Therefore, we conducted a systematic review and meta-
+analysis to quantify the effects of autonomous conversational
+agents on loneliness and, in addition, on other psychological out-
+comes that might plausibly benefit from such interventions –
+namely depression, social isolation, and anxiety – in older adults
+without cognitive impairment.
+Methods
+Study design
+Systematic review and meta-analysis conducted in accordance with
+the Preferred Reporting Items for Systematic Reviews and Meta-
+Analyses (PRISMA) 2020 guidelines. The review aims to synthesize
+the evidence regarding the efficacy of autonomous conversational
+agents on loneliness, social isolation, depression, and anxiety in
+older adults without cognitive impairment.
+Protocol and registration
+The protocol for this review was prospectively registered in the
+International Prospective Register of Systematic Reviews under the
+registration number (CRD42024605387) on 31 October 2024.
+Eligibility criteria
+Inclusion criteria: (1) Participants aged 60 years or older without
+cognitive impairment or dementia. (2) Use of autonomous conver-
+sational agents (e.g. social robots, chatbots, and embodied conver-
+sational agents). (3) Reported validated quantitative measures of
+loneliness, social isolation, depression, and/or anxiety both before
+and after the intervention. (4) Any type of intervention study,
+including randomized controlled trials, nonrandomized controlled
+studies, and single-group pre–post designs.
+Exclusion criteria: (1) Not peer-reviewed. (2) Published in a
+language other than English or Japanese. (3) Gray literature, defined
+as non–peer-reviewed sources, such as unpublished reports, theses,
+and
+conference
+abstracts.
+Peer-reviewed
+conference
+papers
+(particularly from engineering fields) were included if they met all
+other inclusion criteria.
+Although our initial eligibility criterion specified participants
+aged 60 years or older, we found that some studies targeting older
+adults also included participants under the age of 60 years. To
+accommodate these real-world recruitment practices while main-
+taining our focus on older populations, we included studies in which
+the mean participant age was 60 years or older. In cases where
+essential outcome data were not reported in the published articles,
+we contacted the authors to obtain the necessary information and
+included the study whenever possible based on the additional data
+provided.
+Information sources and search strategy
+A comprehensive search was conducted using the following elec-
+tronic databases: Ovid MEDLINE (ALL), Embase (1974–2024),
+APA PsycINFO, CINAHL Plus (EBSCOhost), Web of Science,
+IEEE Xplore, ACM Digital Library, Ichushi-Web, CiNii Research,
+and the National Diet Library. The search included studies pub-
+lished up to 1 November 2024.
+For MEDLINE, Embase, PsycINFO, CINAHL Plus, and Web of
+Science, we performed title, abstract, and keyword searches. For
+IEEE Xplore, we conducted title and abstract searches. For the
+remaining databases, we conducted searches without applying
+filters.
+The search terms included Population terms (e.g. ‘aged’ and
+‘elder*’), Technology terms (e.g. ‘chatbot*’, ‘robot*’, and ‘conversa-
+tion* agent’), and Outcome terms (e.g. ‘lonel*’ and ‘depress*’). Further
+details ofthe search strategyare presented inthe Supplementary Note.
+In addition, relevant review articles were manually screened to iden-
+tify additional studies.
+Selection process
+Initial citation search and the collection of title/abstract were
+conducted by YS. Title/abstract and full-text screenings were per-
+formed independently by two reviewers. For English-language
+articles, the screening was conducted independently by YS and
+NN. For Japanese-language articles, the screening was independ-
+ently conducted by YS and DI. Discrepancies at any stage were
+resolved through discussion among four reviewers (HC, YS, DI,
+and NN).
+Data collection process
+YS imported all retrieved citations into a citation manager (Zotero),
+and duplicates were removed. Full texts of potentially relevant
+studies were assessed in detail. Data extraction was performed by
+YS using a predefined spreadsheet and included study characteris-
+tics, participant demographics, intervention details, outcome meas-
+ures, and pre–post change scores. DI and NN cross-checked the
+spreadsheet.
+Data items
+The following data were extracted: study design, number of parti-
+cipants per group, participant characteristics, intervention type and
+duration, outcome measures for loneliness, social isolation, depres-
+sion, and anxiety, and corresponding pre- and post-intervention
+scores.
+Study risk of bias assessment
+Two reviewers (YS and DI) independently assessed the risk of bias
+of each included study. Although we initially planned to use Ver-
+sion 2 of the Cochrane Risk of Bias tool for randomized controlled
+trials and the Newcastle-Ottawa Scale (NOS) for nonrandomized
+studies, the number of randomized controlled trials with two-group
+comparisons was too limited. Therefore, NOS was applied to all
+included studies regardless of study design. Any discrepancies
+between reviewers were resolved through discussion among the
+review team.
+2
+Yuto Satake et al.
+
+=== PAGE 3 ===
+Effect measures
+We had planned to use standardized mean differences to compare
+intervention and control groups. However, due to the limited
+number of studies with two-group comparisons, we calculated
+effect sizes within each intervention group using the standardized
+mean change using change score (SMCC) approach. The primary
+effect measure was SMCC based on validated scales of loneliness.
+Additional outcomes included SMCC values for social isolation,
+depression, and anxiety, where data were available. Since none of
+the included studies reported pre–post correlations required for
+SMCC calculations, we assumed a correlation coefficient (r) of 0.5
+as a conservative default, following common practice in meta-
+analytic research.
+Synthesis methods
+We conducted meta-analyses using a random-effects model if three
+or more eligible studies reported on the same outcome. Meta-
+analyses were performed using R software with the metafor pack-
+age. We assessed statistical heterogeneity using the I2 statistic and
+explored sources of heterogeneity where appropriate. To investigate
+potential sources of heterogeneity, we conducted exploratory sub-
+group analyses based on the type of conversational agent used.
+Specifically, we compared outcomes from studies employing phys-
+ically embodied robots (e.g. humanoid social robots) with those
+using nonrobotic conversational agents (e.g. text-based chatbots or
+screen-based avatars). For contextualization of clinical relevance,
+we additionally summarized the raw pre–post change on the Geri-
+atric Depression Scale (GDS), the most frequently used validated
+scale, across eligible studies as a simple unweighted mean. Studies
+with reporting inconsistencies were excluded from this descriptive
+summary. This analysis was exploratory and not part of the infer-
+ential meta-analyses.
+In addition, we performed leave-one-out (LOO) analyses and
+excluded small-sample studies to explore their influence on overall
+results. As part of the sensitivity analyses related to the assumed
+correlation coefficient (r), we re-ran all meta-analyses using r = 0.3
+and r = 0.7 to evaluate the impact of this assumption on the
+estimated effect sizes.
+Reporting bias assessment
+Funnel plots were generated, and Egger’s test was performed to
+assess potential publication bias. If asymmetry was observed, we
+planned to conduct sensitivity analyses and interpret the results
+with caution, considering possible small-study effects.
+Results
+Study selection
+A total of 2,540 records were identified through database searches.
+After removing duplicates, 1,445 unique records remained. Of
+these, 116 full-text articles were assessed for eligibility, and 17 stud-
+ies met the inclusion criteria. Three of these were excluded from the
+effect size calculation due to missing group-level means (Broadbent
+et al., 2014; Ring, Shi, Totzke, & Bickmore, 2015; Wang & Li, 2024).
+The study selection process is illustrated in the PRISMA 2020 flow
+diagram (Figure 1).
+Study characteristics
+Study characteristics are summarized in Table 1, with further details
+provided in Supplementary Table S1. Sample sizes of the interven-
+tion groups ranged from 4 to 291 participants (median = 18;
+mean = 43.6; standard deviation [SD] = 74.1). Participants’ ages
+ranged from 50 to 98 years, with most studies targeting adults aged
+65 years or older. Based on data from 16 of the 17 included studies,
+other than one without a reported mean age, the weighted mean age
+of participants across intervention groups was 78.1 years. SDs were
+available for 14 studies, and a pooled SD was therefore not calcu-
+lated. The majority of participants were women, and three studies
+included only female participants. Of the 17 included studies,
+10 specifically targeted community-dwelling older adults living
+alone. Two studies involved community-dwelling older people
+without restricting to living situation. The remaining five studies
+were conducted in institutional or assisted living settings, including
+nursing homes, care homes, and retirement villages.
+The most frequently reported additional outcome was quality
+of life, included in seven studies. Study designs included eight
+single-arm pre–post studies (including one case series), four non-
+randomized two-arm studies, and three randomized controlled
+trials – one of which employed a crossover design and another a
+delayed intervention model. Of the 17 studies, 12 assessed loneli-
+ness, 11 assessed depression, one assessed anxiety, and none
+assessed social isolation using validated outcome measures. Ten
+of 11 studies evaluating depression used the GDS (Yesavage et al.,
+1982), and 1 used the Patient Health Questionnaire-9 (Kroenke,
+Spitzer, & Williams, 2001). Ten of 12 studies evaluating loneliness
+used the UCLA Loneliness Scale (in various versions) (Hays &
+DiMatteo, 1987; Russell, Peplau, & Cutrona, 1980; Russell, 1996),
+1 used De Jong Gierveld Loneliness Scale (Gierveld & Tilburg,
+2006), and 1 used Ando, Osada and Kodama Loneliness Scale
+(Ando, Hisao, & Kodama, 2000).
+Interventions varied widely in both platform and function.
+Nine deployed robots, while eight utilized nonrobotic conversa-
+tional agents: four involved PVAs, two used screen-based
+embodied agents, and two used chatbots. The most commonly
+used device was the Amazon Echo (three studies) (Jones et al.,
+2024; Jones et al., 2021; Yan et al., 2024), followed by Hyodol (two
+studies) (Lee, Nah, Kim, Choi, & Park, 2024; Lee et al., 2023). Only
+one study deployed LLM-based conversational agents (Wang & Li,
+2024). All other studies used different devices or applications.
+Agent functions ranged from conversation-based interaction to
+features such as riddles, online shopping support, reminders,
+games, video calling (e.g. Skype), encouragement for physical
+activity, singing, dancing, dietary suggestions, and cognitive train-
+ing. Intervention duration ranged from three brief sessions to
+4 months, with usage intensity varying from short daily inter-
+actions to continuous availability.
+Risk of bias in studies
+The mean NOS score was 4.1 (SD = 1.2), with a range of 2–7. One
+study was rated as high quality (7–9 points), 10 studies as moderate
+quality (4–6 points), and 6 studies as low quality (0–3 points)
+(Table 2). Notably, some NOS items – such as ‘Selection of non-
+exposed cohort’ and ‘Comparability of cohorts’ – were rated as ‘not
+applicable’ for single-arm designs. Importantly, no study received
+a star for ‘Assessment of outcome’, reflecting the absence of
+Psychological Medicine
+3
+
+=== PAGE 4 ===
+blinded outcome evaluation. While most studies received stars for
+‘Ascertainment of exposure’ and ‘Was follow-up long enough for
+outcomes to occur?’, the actual quality of implementation in these
+items varied. Although not formally assessed within the NOS
+framework, several two-arm studies included participants with
+notably high educational backgrounds in the intervention groups,
+which is one of the essential selection biases (Lim, 2023; Papado-
+poulos et al., 2022; Wang & Li, 2024).
+Results of individual studies
+Among the included studies, 10 assessed loneliness and nine
+assessed depression using validated pre- and post-intervention
+measures in the intervention group. The effect sizes and their
+95% confidence intervals (CIs) for each individual study are pre-
+sented in Figure 2. For loneliness, SMCCs ranged from 0.02 to 0.96,
+and for depression, they ranged from 0.18 to 0.69. Notably, no study
+Figure 1. PRISMA 2020 flow diagram.
+4
+Yuto Satake et al.
+
+=== PAGE 5 ===
+Table 1. The summary of the included studies
+Author (year)
+Country
+N
+Living situation
+Diagnosis
+Intervention
+type
+Agent description
+Duration/Frequency
+Outcomes
+Summary
+Yan et al.
+(2024)
+USA
+15
+Living alone
+(independent, at
+home)
+Community-
+dwelling older
+adults
+PVA
+Alexa (Amazon Echo: A
+commercial voice-controlled
+smart speaker equipped)
+4 weeks; daily use; ≥5 times/day
+(instructed); reminders sent on
+days 7, 14, and 21 if below
+threshold
+Lo
+・Significant reduction in
+loneliness after 4 weeks
+・Total time spent with
+Alexa was significantly
+correlated with
+loneliness reduction
+Wang and Li
+(2024)
+China
+4
+Nursing home
+residents
+NR; assumed
+cognitively
+normal nursing
+home residents
+Chatbot
+ChatGPT 3.0 (via headset + screen
++ researcher-supported
+dialogue)
+8 weeks; 15–30 min, once/week (8
+sessions total)
+Lo, De
+・No significant changes
+in loneliness and
+depression
+Lee et al. (2024) USA
+30
+70% lived alone
+Community-
+dwelling older
+adults
+Robot
+Hyodol: Doll-shaped socially
+assistive humanoid robot with
+speech
+4 months; daily use; individual usage
+not strictly prescribed
+Lo, De
+・Depressive symptoms
+improved significantly
+・Loneliness decreased
+but not significantly
+Jones et al.
+(2024)
+USA
+34
+All participants
+lived alone in
+independent
+living facilities
+Community-
+dwelling older
+adults;
+Cognitively
+normal to mildly
+impaired (MoCA
+mean = 23.5)
+PVA
+Alexa (audio-only, Echo Dot vs.
+video, Echo Show)
+12 weeks; daily use; ≥30 min/day
+(prescribed routine activities)
+Lo
+・Significant reduction in
+loneliness
+・Significant increase in
+perceived social
+support
+Chou et al.
+(2024)
+Taiwan
+15
+47% living alone
+Psychiatric
+outpatients with
+depression or
+anxiety disorders
+Chatbot
+LINE-based health chatbot
+4 weeks; daily use; 82.5% adherence
+(≥65 group)
+Lo, De, An
+・Significant loneliness
+reduction
+・No significant change in
+depression or anxiety
+Lim (2023)
+South Korea
+31
+Living alone
+Community-
+dwelling older
+adults
+Robot
+PIO: Parrot-shaped socially
+assistive robot
+6 weeks; 50 min, 2 sessions/week (12
+sessions total)
+Lo, De
+・Significant
+improvement in
+loneliness, depression,
+and cognitive function
+Lee, Nam,
+Chon, Park,
+and Choi
+(2023)
+South Korea
+169
+95.3% lived alone;
+39% had no
+contact with
+children
+Community-
+dwelling older
+adults
+Robot
+Hyodol: Doll-shaped socially
+assistive humanoid robot with
+speech
+3 months (6 months also); daily use;
+24 h inactivity triggers alert
+De
+・Depressive symptoms
+significantly improved
+at 3 months, but the
+effect was not
+maintained at
+6 months.
+Park and Kim
+(2022)
+South Korea
+291
+Living alone
+Community-
+dwelling older
+adults; multiple
+chronic illnesses
+are common
+PVA
+NUGU Candle: Commercial
+Korean AI speaker with voice
+interaction features
+2 months; daily use; comparison
+between frequent (≥5/week) and
+intermittent users
+Lo, De
+・Significant reduction in
+loneliness and
+depression
+・Loneliness reduction
+more pronounced in
+frequent users
+(Continued)
+Psychological Medicine
+5
+
+=== PAGE 6 ===
+Table 1. (Continued)
+Author (year)
+Country
+N
+Living situation
+Diagnosis
+Intervention
+type
+Agent description
+Duration/Frequency
+Outcomes
+Summary
+Papadopoulos
+et al. (2022)
+UK and Japan
+12
+Care home
+residents living
+in a single room
+Older adults
+without severe
+dementia, severe
+mental health
+issues, or severe
+frailty
+Robot
+Pepper: Socially assistive
+humanoid robot with speech. It
+was culturally personalized
+(Experimental group). 4 feet tall
+2 weeks; 6 sessions × up to 3 h each
+Lo
+・No significant change in
+loneliness
+Kramer, Van
+Velsen,
+Clark,
+Mulder, and
+De Vet
+(2022)
+The Netherlands
+32
+Living alone
+Community-
+dwelling older
+adults
+Screen-
+based
+embodied
+agents
+PACO: Two 2D cartoon-style
+avatars (Herman for nutrition,
+Ellen for social advice), text-
+based, non-animated.
+8 weeks; daily use; self-paced use;
+median total use 15 h
+Lo
+・No significant change in
+loneliness and eating
+behavior
+Jones et al.
+(2021)
+USA
+16
+Living alone
+Community-
+dwelling older
+adults aged 75+
+years with
+normal cognitive
+functioning
+PVA
+Alexa (Amazon Echo: A
+commercial voice-controlled
+smart speaker equipped)
+4 weeks (8 weeks actually, but it was
+not for measurements of
+loneliness); daily; minimum 5
+interactions per day during the
+first 4 weeks (mean ~ 18/day);
+voluntary use thereafter
+Lo
+・Significant reduction in
+loneliness
+・Relational greetings to
+Alexa predicted
+loneliness reduction
+Kargar et al.
+(2017)
+USA
+7
+Living at an
+assisted living
+facility
+Older adults with
+no to moderate
+depression
+Robot
+eBEAR: Animal-like social robot
+with facial expression
+generation and dialogue
+capabilities
+1 month; 3 sessions per week (up to 1
+h/session)
+De
+・Improvement in
+depression scores in
+several participants
+Broadbent
+et al. (2016)
+New Zealand
+27
+Living in rest home
+and nursing
+home units
+Older adults; mixed
+cognitive status
+(35% with AMTS
+≤6, suggesting
+cognitive
+impairment)
+Robot
+Guide: Stationary touchscreen
+robot offering scripted speech
+interactions. Cafero: Stationary
+touchscreen robot with similar
+functions to Guide.
+12 weeks; robots were available for
+14 h (6 AM–8 PM) a day at the
+lounge of facilities; no usage
+requirement enforced
+De
+・No significant
+differences in
+depression, quality of
+life, or mobility between
+groups
+Ring et al.
+(2015)
+USA
+7
+Living alone
+Older adults
+without
+significant
+depression
+symptoms
+(screened with
+PHQ–2)
+Screen-
+based
+embodied
+agents
+(proactive
+version)
+Animated touchscreen-based
+avatar using synthetic voice,
+facial expressions, and gestures
+1 week; daily; proactive version
+initiated conversation via motion
+sensor
+Lo
+・Proactive agent
+significantly reduced
+loneliness and
+increased happiness
+and comfort compared
+to the passive agent
+・Longer interaction time
+correlated with greater
+loneliness reduction
+(Continued)
+6
+Yuto Satake et al.
+
+=== PAGE 7 ===
+Table 1. (Continued)
+Author (year)
+Country
+N
+Living situation
+Diagnosis
+Intervention
+type
+Agent description
+Duration/Frequency
+Outcomes
+Summary
+Broadbent
+et al. (2014)
+New Zealand
+29
+Independent living
+apartments in a
+retirement
+village
+Older adults;
+cognitive
+function
+assessed (AMTS
+mean = 9.2/10);
+mostly
+cognitively intact
+Robot
+iRobiQ: Small table-top robot with
+touchscreen. Cafero: Larger
+robot with touchscreen
+6 weeks robot condition +6 weeks
+no-robot control (crossover), with
+an 18-day washout period; daily;
+no enforced usage amount
+De
+・No significant
+improvements in
+depression, quality of
+life, or medication
+adherence detected
+Tanaka et al.
+(2012)
+Japan
+18
+Living alone
+Community-
+dwelling older
+female adults
+without
+diagnosed
+dementia (MMSE
+≥24)
+Robot
+Kabochan: Doll-shaped socially
+assistive humanoid robot with
+speech
+8 weeks; daily; interactions not
+strictly standardized
+De
+・The change of
+depression scale was
+not statistically
+significant.
+・Cognitive scales showed
+improvements.
+Suzuki,
+Kanamori,
+and Ueda
+(2005)
+Japan
+4
+Living alone
+Community-
+dwelling older
+female adults
+without
+diagnosed
+dementia
+Robot
+Ifbot; humanoid robot capable of
+recognizing speech and
+displaying emotional
+expressions
+4 weeks; daily; encouraged to
+interact daily
+De, Lo
+・Some participants
+showed improvement
+in depression scores
+Note: N and Diagnosis represent the number of participants and diagnoses in the intervention group. Abbreviations: PVA, personal voice assistant; Lo, loneliness; De, depression; An, anxiety; NR, not reported; MoCA, Montreal Cognitive Assessment; MMSE,
+Mini-Mental State Examination; PHQ-2, Patient Health Questionnaire-2; AMTS, Abbreviated Mental Test Score.
+Psychological Medicine
+7
+
+=== PAGE 8 ===
+Table 2. Risk of bias assessment using the Newcastle-Ottawa Scale
+Author (Year)
+Total
+score
+(max 9 ☆)
+Selection (max 4 ☆)
+Comparability
+(max 2 ☆)
+Outcome (max 3 ☆)
+Representativeness
+of the exposed
+cohort
+Selection of
+the non-
+exposed
+cohort
+Ascertainment
+of exposure
+Demonstration that the outcome
+of interest was not present at the
+start of the study
+Comparability of
+cohorts based on the
+design or analysis
+Assessment
+of outcome
+Was the follow-up
+long enough for
+outcomes to occur
+Adequacy of
+follow-up of
+cohorts
+Yan, Johnson,
+and Jones
+(2024)
+4
+☆
+NA
+☆
+☆
+NA
+☆
+Wang & Li,
+(2024)
+3
+☆
+☆
+☆
+Lee et al. (2024)
+5
+☆
+NA
+☆
+☆
+NA
+☆
+☆
+Jones et al.
+(2024)
+4
+☆
+NA
+☆
+☆
+NA
+☆
+Chou et al.
+(2024)
+3
+☆
+NA
+☆
+NA
+☆
+Lim (2023)
+6
+☆
+☆
+☆
+☆
+☆
+☆
+Lee et al. (2023)
+5
+☆
+NA
+☆
+☆
+NA
+☆
+☆
+Park and Kim
+(2022)
+5
+☆
+NA
+☆
+☆
+NA
+☆
+☆
+Papadopoulos
+et al. (2022)
+4
+☆
+☆
+☆☆
+Kramer et al.
+(2022)
+4
+☆
+NA
+☆
+☆
+NA
+☆
+Jones et al.
+(2021)
+3
+☆
+NA
+☆
+NA
+☆
+Kargar et al.
+(2017)
+3
+☆
+NA
+☆
+NA
+☆
+Broadbent
+et al. (2016)
+2
+☆
+☆
+Ring et al.
+(2015)
+5
+☆
+☆
+☆
+☆
+☆
+Broadbent
+et al. (2014)
+3
+☆
+☆
+☆
+Tanaka et al.
+(2012)
+7
+☆
+☆
+☆
+☆
+☆
+☆
+☆
+Suzuki et al.
+(2005)
+4
+☆
+NA
+☆
+☆
+NA
+☆
+☆indicates that the study met the criterion and was awarded 1 point on the Newcastle–Ottawa Scale (NOS); ☆☆indicates 2 points where applicable (comparability). Blank cells indicate 0 points; NA = not applicable. Total scores were calculated by
+summing awarded stars.
+8
+Yuto Satake et al.
+
+=== PAGE 9 ===
+showed a negative effect (i.e. worsening of symptoms). Anxiety
+was evaluated in only one study using a chatbot intervention (Chou,
+Lin, Lee, Lee, & Cheng, 2024), which reported no significant pre–
+post change in anxiety with a SMCC score of 0.23 (95% CI [0.10–
+0.56]), suggesting a reduction in anxiety symptoms. Although a
+study measured a subjective measure of social support (Jones et al.,
+2024), no studies deployed an objective scale for social isolation.
+Results of syntheses
+Meta-analyses were conducted for loneliness and depression only
+based on the number of included papers.
+Ten studies were included in the meta-analysis for loneliness.
+The pooled SMCC was 0.350 (95% CI: 0.180–0.520, p < 0.001),
+indicating a mild to moderate reduction in loneliness following
+interventions with conversational agents (Figure 2). Statistical het-
+erogeneity was moderate (I2 = 46.8%, τ2 = 0.029), and the hetero-
+geneity test was not statistically significant (Q(9) = 14.82, p = 0.096).
+The exploratory subgroup analyses comparing studies using robotic
+agents (k = 4) versus nonrobotic agents (k = 6) showed a somewhat
+largerpooledeffect in the robotic group (0.479,95%CI:0.023–0.935,
+p = 0.039,I2 = 65.5%) compared to the nonroboticgroup (0.274,95%
+CI: 0.174–0.374, p < 0.001, I2 = 0%) (Supplementary Figure S1).
+Nine studies were included in the meta-analysis for depression.
+The pooled SMCC was 0.464 (95% CI: 0.327–0.602, p < 0.001),
+indicating a mild to moderate reduction in depressive symptoms
+following the intervention (Figure 2). Heterogeneity was low to
+moderate (I2 = 35.9%, τ2 = 0.013), and the test for heterogeneity was
+not statistically significant (Q(8) = 11.14, p = 0.194). Across studies
+using the GDS-15 with valid reporting (n = 7; excluding Lim, 2023
+due to reporting inconsistencies), the mean pre–post raw change
+was 1.3 points (SD = 0.6). Subgroup analysis was not performed for
+depression due to the limited number of studies using nonrobotic
+agents (n = 2).
+LOO analyses were conducted for both loneliness and depres-
+sion to assess the robustness of the findings. In both cases, exclusion
+of individual studies did not materially alter the overall pooled
+effect sizes, indicating that no single study unduly influenced the
+results (Supplementary Figure S2). Notably, Jones et al. (2024) was
+the only meta-analyzed study that included any participants aged
+<60 years, and its exclusion produced results very similar to the
+main analyses (Jones et al., 2024). Ring et al. (2015) also included
+some participants aged <60 years, but was not included in the meta-
+analyses due to missing group-level means (Ring et al., 2015).
+Additionally, sensitivity analyses were performed using alternative
+assumptions for the pre–post correlation used in the SMCC calcu-
+lation. The primary analysis used r = 0.5, but analyses were also run
+using r = 0.3 and r = 0.7. The pooled effect sizes remained stable
+across these values, suggesting that the results were not sensitive to
+variations in the assumed correlation (Supplementary Figures S3
+and S4).
+Reporting biases
+To assess potential reporting biases, funnel plots were visually
+inspected for asymmetry in the meta-analyses of loneliness and
+depression. As shown in Supplementary Figure S5, the distribution
+of effect sizes appeared generally symmetrical for both outcomes,
+suggesting a low risk of publication bias. We also conducted Egger’s
+regression test to statistically assess funnel plot asymmetry. The test
+indicated no significant evidence of small-study effects for either
+outcome: loneliness (z = 1.0, p = 0.295) and depression (z = 0.04,
+p = 0.967). These findings support the visual interpretation that the
+risk of publication bias was low for both outcomes.
+Discussion
+This systematic review and meta-analysis included 17 studies evalu-
+ating the effects of autonomous conversational agents on loneliness,
+depression, social isolation, and anxiety in older adults without
+cognitive impairment. Although several studies included a control
+group,only six provided sufficient data for group-level comparisons,
+and all meta-analytic effect sizes were therefore based on pre–post
+changes within intervention groups. Meta-analytic results indicated
+small to moderate improvements in loneliness (SMCC = 0.350) and
+depressive symptoms (SMCC = 0.464), with no evidence of symp-
+tom worsening in any study. Subgroup analyses for loneliness
+Figure 2. Forest plots of pooled standardized mean change using change score (SMCC). Each study’s point estimate and 95% CI are shown. The left panel shows results for
+loneliness, and the right panel shows results for depression. SMCC was calculated by dividing the mean pre–post difference by the SD of the change scores, assuming a pre–post
+correlation of r = 0.5. Positive values indicate improvements (i.e. reductions in loneliness or depressive symptoms) following the intervention. Pooled effect sizes were estimated
+using a random-effects model.
+Psychological Medicine
+9
+
+=== PAGE 10 ===
+suggested that physically embodied social robots may yield greater
+benefits than nonrobotic agents, though the small number of robot-
+based studies merits caution. Sensitivity analyses confirmed the
+robustness of findings, and no significant publication bias was
+detected. These results support the potential utility of conversational
+agents, particularly social robots, in promoting psychological well-
+being among older adults without cognitive impairment.
+This review found that research on conversational agents for
+cognitively unimpaired older adults has primarily focused on lone-
+liness and depression, with anxiety and social isolation rarely
+addressed. Only one study assessed anxiety (Chou et al., 2024),
+and none included validated measures of social isolation. This is
+somewhat surprising, given that both are well-documented chal-
+lenges in later life (Holt-Lunstad, 2024) and often examined in
+conjunction with loneliness in related research fields (Gadbois et al.,
+2022; Kwok et al., 2024; Lai, Li, Ou, & Li, 2020). The absence of
+social isolation measures may reflect the dominance of self-
+reported psychological constructs in this field or a lack of consensus
+on how to operationalize social connectivity objectively. The con-
+sistent use of the UCLA Loneliness Scales (in various versions) and
+the GDS suggests a preference for well-validated, standardized tools
+in this literature. However, inconsistencies in the reported score
+ranges – where some outcomes deviated from the expected theor-
+etical limits of the scales – were occasionally observed, raising
+concerns about scoring accuracy or reporting clarity in a few
+studies.
+The findings of this review suggest that conversational agents,
+including social robots and voice assistants, may help alleviate
+loneliness and depressive symptoms in older adults. To our know-
+ledge, no previous meta-analysis has specifically focused on con-
+versational agents in this population, and only a limited number of
+reviews have addressed the topic. For example, recent scoping and
+systematic reviews have reported potential benefits of PVAs and
+screen-based embodied agents for loneliness and depression among
+older adults, although the evidence remains preliminary (Castro
+Martínez, Encuentra, Eulàlia, & Pousada Fernández, 2025; Teo
+et al., 2025). One meta-analysis found a moderate effect of rela-
+tional agents – including nonconversational robots – on loneliness
+(Sha et al., 2024). Other reviews have also reported promising
+effects of social robots on psychological outcomes in older popu-
+lations (Chen, Jones, & Moyle, 2018; Yen, Huang, Chiu, & Jin,
+2024). By contrast, some reviews have raised concerns about the
+quality and quantity of available evidence, concluding that the
+effectiveness of social robots remains uncertain (Pu et al., 2019;
+Yu et al., 2022). These concerns also apply to the present review.
+None of the 17 included studies implemented blinded outcome
+assessment, indicating a potential risk of detection bias. Although
+several studies included comparison groups, only five were able to
+be meta-analyzed as a comparison study, and their methodological
+quality was limited. Therefore, we opted to analyze within-group
+changes using a single-arm pre–post design to explore the psycho-
+logical potential of conversational agents in cognitively unimpaired
+older adults. The diversity in intervention duration, intensity, and
+follow-up periods, along with inconsistencies in reporting dropout
+rates, highlights the need for greater methodological standardiza-
+tion to improve future comparability and cumulative synthesis.
+Moreover, while pooled standardized effects were small to moder-
+ate for depression, the absolute mean change on the GDS-15 was
+modest on average. While a universally accepted minimal clinically
+important difference for the GDS-15 is lacking, a recent individual
+patient data meta-analysis reported a minimal detectable change at
+67% confidence of ~1.95 points (González-Domínguez et al., 2024),
+suggesting that the average pre–post change observed here (1.3
+points) was modest. Given that most studies lacked controls and the
+few controlled trials showed small between-group differences
+(Broadbent et al., 2016; Tanaka et al., 2012), the clinical meaning-
+fulness of the pooled within-group estimates should be interpreted
+with caution.
+The exploratory subgroup analyses for loneliness conducted in
+this review suggested that physically embodied social robots may
+produce somewhat greater effects compared to nonrobotic conver-
+sational agents. According to Weiss, emotional loneliness arises
+from a lack of companionship, which offers reassurance of worth
+and an outlet for intimate self-disclosure. It is well established that
+humans tend to respond to media such as computers and television
+as if they were social entities (Nass & Moon, 2000; Reeves & Nass,
+1996). However, which features of such agents actually foster a
+sense of companionship remains unclear. Prior studies have indi-
+cated that nonverbal features – such as facial expressions, syn-
+chronized gestures, and gaze – can enhance the perception of
+companionship in embodied conversational agents and social
+robots (Kargar et al., 2017; Ring et al., 2015). Furthermore, in a
+study using a PVA, participants with higher baseline loneliness
+scores were more likely to greet the device as they would a person,
+and such behavior predicted subsequent reductions in loneliness
+(Jones et al., 2021). Similarly, in a study involving a doll-shaped
+social robot (Hyodol), participants spontaneously referred to the
+robot as a ‘grandchild’ or ‘companion’, suggesting that personifi-
+cation may have played a role in enhancing emotional engagement
+and therapeutic benefit (Lee et al., 2024). It is possible that physical
+embodiment – through gaze, movement, and affective expression –
+fosters anthropomorphism and, in turn, strengthens companion-
+ship, which may help explain why robots were more effective in
+alleviating loneliness. However, the interventions included in this
+review were diverse in both form and function, often combining
+features such as reminders, music playback, and health-related
+messages. As such, it remains difficult to isolate which specific
+elements contributed most to the observed effects. This comparison
+is hypothesis-generating and should be interpreted with caution
+due to small numbers and heterogeneity. Future research should
+aim to disentangle these components and examine the relative
+impact of conversational flexibility, physical expression, and other
+design features (Supplementary Figure S6).
+This review has several methodological strengths. To our
+knowledge, it is the first systematic review and meta-analysis to
+compare the effects of both robotic and nonrobotic conversational
+agents in older adults. We examined a wide range of outcomes –
+including loneliness, depression, and anxiety – and also collected
+data on background characteristics such as living situation and
+cognitive status. Robustness of the findings was assessed through
+sensitivity analyses and evaluation of publication bias. However,
+there are several limitations to consider. First, our pooled esti-
+mates rely primarily on within-group pre–post changes in the
+intervention arms, which are vulnerable to confounding, regres-
+sion to the mean, and other nonspecific effects. Second, overall
+study quality was modest: only one study was rated high quality,
+and many exhibited multiple risks of bias. Third, interventions
+varied widely in content, agent type, functionality, setting, and
+usage frequency. This heterogeneity increases statistical uncer-
+tainty and precludes firm conclusions about causality or about
+which components are most effective. Fourth, although we
+excluded trials designed for populations with diagnosed cognitive
+disorders, some studies may have enrolled participants with mild
+cognitive impairment, which could affect responsiveness. Fifth,
+10
+Yuto Satake et al.
+
+=== PAGE 11 ===
+participant characteristics were inconsistent across studies; several
+samples were skewed toward individuals with higher educational
+attainment or socioeconomic status,limitinggeneralizability.Finally,
+few studies included long-term follow-up, so the durability of any
+observed benefits remains uncertain. In light of these issues, our
+findings should be interpreted as overall trends across diverse imple-
+mentations, rather than evidence of comparative or component-
+specific efficacy.
+Conclusion
+This systematic review highlights that conversational agents –
+including both robotic and nonrobotic systems – have the potential
+to support psychological well-being among community-dwelling
+older adults without cognitive impairment. Although the overall
+evidence base remains limited and heterogeneous, particularly in
+terms of study quality and intervention duration, the findings
+suggest that such technologies may help alleviate loneliness and
+depressive symptoms. This trend may be further supported by the
+development of LLMs. Further high-quality, long-term studies with
+rigorous designs are needed to clarify their effectiveness and inform
+future development and implementation.
+Supplementary material. The supplementary material for this article can be
+found at http://doi.org/10.1017/S0033291725103073.
+Acknowledgments. The authors would like to acknowledge the use of artifi-
+cial intelligence (AI) tools during the development of this manuscript. OpenAI’s
+ChatGPT (GPT-4o and o3; https://chat.openai.com) was used between April
+and May 2025 to assist with idea generation, language refinement, and sum-
+marization of extracted data. The research design, study selection, and screening
+process were conducted independently by the authors, and all outputs generated
+by AI were reviewed and revised by the authors for accuracy and clarity. In
+addition, the illustration of Supplementary Figure S6 was created with the
+assistance of Gamma (https://gamma.app) in April 2025. The authors confirm
+that no generative AI tool was used to create novel scientific content or to
+analyze study data, and all final decisions regarding content, structure, and
+interpretation were made by the authors.
+Author contribution. YS designed the study, conducted data collection,
+screening, statistical analysis, and drafted the manuscript. NN screened
+English-language articles. DI screened Japanese-language articles and reviewed
+the risk of bias. HC supervised the study design and analysis. RH supervised the
+project and manuscript preparation. MI critically reviewed the manuscript and
+suggested improvements. All authors approved the final version of the manu-
+script.
+Funding statement. This work was supported by the SENSHIN Medical
+Research Foundation Overseas Study grant.
+Competing interests. The authors declare none.
+Ethical standard. This study is a systematic review and meta-analysis based
+on previously published data and did not involve human participants. There-
+fore, ethical approval was not required.
+References
+Ando, T., Hisao, O., & Kodama, Y. (2000). Construction of a new loneliness scale
+and correlates of loneliness among middle aged and aged. Journal of the
+College of Education and Human Sciences Yokohama National University.
+The Social Sciences, 3, 19–27.
+Balki, E., Hayes, N., & Holland, C. (2022). Effectiveness of technology interven-
+tions in addressing social isolation, connectedness, and loneliness in older
+adults: Systematic umbrella review. JMIR Aging, 5(4), e40125. https://doi.
+org/10.2196/40125.
+Broadbent, E., Kerse, N., Peri, K., Robinson, H., Jayawardena, C., Kuo, T., Datta,
+C., Stafford, R., Butler, H., Jawalkar, P., Amor, M., Robins, B., & MacDonald,
+B. (2016). Benefits and problems of health-care robots in aged care settings: A
+comparison trial. Australasian Journal on Ageing, 35(1), 23–29. https://doi.
+org/10.1111/ajag.12190.
+Broadbent, E., Peri, K., Kerse, N., Jayawardena, C., Kuo, I., Datta, C., & MacDo-
+nald, B. (2014). Robots in older people’s homes to improve medication
+adherence and quality of life: A randomised cross-over trial In M. Beetz, B.
+Johnston, & M. Williams (Eds.), Social Robotics (Lecture Notes in Computer
+Science), (Vol. 8755, pp. 64–73). University of Auckland. Springer. https://doi.
+org/10.1007/978-3-319-11973-1_7.
+Castro Martínez, E., Encuentra, H., Eulàlia, & Pousada Fernández, M. (2025).
+Voice assistants’ influence on loneliness in older adults: A systematic review.
+Disability and Rehabilitation: Assistive Technology, 20(3), 521–535. https://
+doi.org/10.1080/17483107.2024.2397030.
+Chen, S.-C., Jones, C., & Moyle, W. (2018). Social robots for depression in older
+adults: A systematic review. Journal of Nursing Scholarship, 50(6), 612–622.
+https://doi.org/10.1111/jnu.12423.
+Chou, Y.-H., Lin, C., Lee, S.-H., Lee, Y.-F., & Cheng, L.-C. (2024). User-friendly
+Chatbot to mitigate the psychological stress of older adults during the
+COVID-19 pandemic: Development and usability study. JMIR Formative
+Research, 8, e49462. https://doi.org/10.2196/49462.
+Döring, N., Conde, M., Brandenburg, K., Broll, W., Gross, H.-M., Werner, S., &
+Raake, A. (2022). Can communication technologies reduce loneliness and
+social isolation in older people? A Scoping Review of Reviews. International
+Journal of Environmental Research and Public Health, 19(18), 11310. https://
+doi.org/10.3390/ijerph191811310.
+Gadbois, E. A., Jimenez, F., Brazier, J. F., Davoodi, N. M., Nunn, A. S., Mills,
+W. L., Dosa, D., & Thomas, K. S. (2022). Findings from talking tech: A
+technology training pilot intervention to reduce loneliness and social isola-
+tion among homebound older adults. Innovation in Aging, 6(5), igac040.
+https://doi.org/10.1093/geroni/igac040.
+Gasteiger, N., Loveys, K., Law, M., & Broadbent, E. (2021). Friends from the
+future: A scoping review of research into robots and computer agents to
+combat loneliness in older people. Clinical Interventions in Aging, 16,
+941–971. https://doi.org/10.2147/CIA.S282709.
+Gierveld, J. D. J., & Tilburg, T. V. (2006). A 6-item scale for overall, emotional,
+and social loneliness: Confirmatory tests on survey data. Research on Aging,
+28(5), 582–598. https://doi.org/10.1177/0164027506289723.
+González-Domínguez, N. P., Wu, Y., Fan, S., Levis, B., Sun, Y., Gilbody, S.,
+Ioannidis, J. P. A., Harel, D., Vigod, S. N., Markham, S., Ziegelstein, R. C.,
+Cuijpers, P., Patten, S. B., Boruff, J. T., Thombs, B. D., Benedetti, A., Krishnan,
+A., He, C., Santo, T. D., … Weyerer, S. B. (2024). Individual patient data
+meta-analysis estimates the minimal detectable change of the Geriatric
+Depression Scale-15. Journal of Clinical Epidemiology, 173. https://doi.
+org/10.1016/j.jclinepi.2024.111443.
+Guo, B., Zhang, X., Wang, Z., Jiang, M., Nie, J., Ding, Y., Yue, J., & Wu, Y. (2023).
+How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation,
+and Detection (No. arXiv:2301.07597). arXiv. https://doi.org/10.48550/
+arXiv.2301.07597
+Hays, R. D., & DiMatteo, M. R. (1987). A short-form measure of loneliness.
+Journal of Personality Assessment, 51(1), 69–81. https://doi.org/10.1207/
+s15327752jpa5101_6.
+Holt-Lunstad, J. (2024). Social connection as a critical factor for mental and
+physical health: Evidence, trends, challenges, and future implications. World
+Psychiatry, 23(3), 312–332. https://doi.org/10.1002/wps.21224.
+Irfan, B., Kuoppamäki, S., Hosseini, A., & Skantze, G. (2025). Between reality
+and delusion: Challenges of applying large language models to companion
+robots for open-domain dialogues with older adults. Autonomous Robots,
+49(1), 9. https://doi.org/10.1007/s10514-025-10190-y.
+Japan Cabinet Office. (2024). Annual Report on the Ageing Society 2024. https://
+www8.cao.go.jp/kourei/whitepaper/w-2024/gaiyou/pdf/1s1s2s.pdf.
+Jones, V.K., Hanus, M., Yan, C., Shade, M.Y., Blaskewicz Boron, J., & Maschieri
+Bicudo, R. (2021). Reducing loneliness among aging adults: The roles of
+personal voice assistants and anthropomorphic interactions. Frontiers in
+Public Health, 9, 750736. https://doi.org/10.3389/fpubh.2021.750736
+Jones, V. K., Yan, C., Shade, M. Y., Boron, J. B., Yan, Z., Heselton, H. J.,
+Johnson, K., & Dube, V. (2024). Reducing loneliness and improving social
+Psychological Medicine
+11
+
+=== PAGE 12 ===
+support among older adults through different modalities of personal voice
+assistants. Geriatrics (Basel, Switzerland), 9(2). https://doi.org/10.3390/
+geriatrics9020022.
+Kargar, A., Mahoor, M., & IEEE. (2017). A pilot study on the eBear socially
+assistive robot: Implication for interacting with elderly people with moderate
+depression (pp. 756–762). University of Denver. https://doi.org/10.1109/
+HUMANOIDS.2017.8246957.
+Kramer, L. L., Van Velsen, L., Clark, J. L., Mulder, B. C., & De Vet, E. (2022). Use
+and effect of embodied conversational agents for improving eating behavior
+and decreasing loneliness among community-dwelling older adults: Ran-
+domized controlled trial. JMIR Formative Research, 6(4), e33974. https://doi.
+org/10.2196/33974.
+Kroenke, K., Spitzer, R. L., & Williams, J. B. W. (2001). The PHQ-9. Journal of
+General Internal Medicine, 16(9), 606–613. https://doi.org/10.1046/j.1525-
+1497.2001.016009606.x.
+Kwok, J. Y. Y., Jiang, D., Yeung, D. Y., Choi, N. G., Ho, R. T. H., Warner, L. M., &
+Chou, K.-L. (2024). Layperson-delivered telephone-based Behavioral activa-
+tion among low-income older adults during the COVID-19 pandemic: The
+HEAL-HOA randomized clinical trial. JAMA Network Open, 7(6), e2416767.
+https://doi.org/10.1001/jamanetworkopen.2024.16767.
+Lai, D. W. L., Li, J., Ou, X., & Li, C. Y. P. (2020). Effectiveness of a peer-based
+intervention on loneliness and social isolation of older Chinese immigrants in
+Canada: A randomized controlled trial. BMC Geriatrics, 20(1), 356. https://
+doi.org/10.1186/s12877-020-01756-9.
+Lee, O. E., Nah, K. O., Kim, E. M., Choi, N. G., & Park, D.-H. (2024). Exploring
+the use of socially assistive robots among socially isolated Korean American
+older adults. Journal of Applied Gerontology, 43(9), 1295–1304. https://doi.
+org/10.1177/07334648241236081.
+Lee, O. E. K., Nam, I., Chon, Y., Park, A., & Choi, N. (2023). Socially assistive
+humanoid robots: Effects on depression and health-related quality of life
+among low-income, socially isolated older adults in South Korea. Journal
+of
+Applied
+Gerontology,
+42(3),
+367–375.
+https://doi.org/10.1177/0733
+4648221138283.
+Lee, S. L., Pearce, E., Ajnakina, O., Johnson, S., Lewis, G., Mann, F., Pitman, A.,
+Solmi, F., Sommerlad, A., Steptoe, A., Tymoszuk, U., & Lewis, G. (2021).
+The association between loneliness and depressive symptoms among adults
+aged 50 years and older: A 12-year population-based cohort study. The
+Lancet Psychiatry, 8(1), 48–57. https://doi.org/10.1016/S2215-0366(20)
+30383-7.
+Lim, J. (2023). Effects of a cognitive-based intervention program using social
+robot PIO on cognitive function, depression, loneliness, and quality of life of
+older adults living alone. Frontiers in Public Health, 11, 1097485. https://doi.
+org/10.3389/fpubh.2023.1097485.
+Luhmann, M., & Hawkley, L. C. (2016). Age differences in loneliness from late
+adolescence to oldest old age. Developmental Psychology, 52(6), 943–959.
+https://doi.org/10.1037/dev0000117.
+Nass, C., & Moon, Y. (2000). Machines and mindlessness: Social responses to
+computers. Journal of Social Issues, 56(1), 81–103. https://doi.org/10.1111/
+0022-4537.00153.
+Papadopoulos, C., Castro, N., Nigath, A., Davidson, R., Faulkes, N., Menicatti,
+R., Khaliq, A. A., Recchiuto, C., Battistuzzi, L., Randhawa, G., Merton, L.,
+Kanoria, S., Chong, N.-Y., Kamide, H., Hewson, D., & Sgorbissa, A. (2022).
+The CARESSES randomised controlled trial: Exploring the health-related
+impact of culturally competent artificial intelligence embedded into socially
+assistive robots and tested in older adult care homes. International Journal
+of Social Robotics, 14(1), 245–256. https://doi.org/10.1007/s12369-021-
+00781-x.
+Park, S., & Kim, B. (2022). The impact of everyday AI-based smart speaker use
+on the well-being of older adults living alone. Technology in Society, 71.
+https://doi.org/10.1016/j.techsoc.2022.102133.
+Pu, L., Moyle, W., Jones, C., & Todorovic, M. (2019). The effectiveness of social
+robots for older adults: A systematic review and meta-analysis of randomized
+controlled studies. The Gerontologist, 59(1), e37–e51. https://doi.org/
+10.1093/geront/gny046.
+Reeves, B., & Nass, C. I. (1996). The media equation: How people treat computers,
+television, and new media like real people and places. CSLI Publications;
+Cambridge University Press.
+Ring, L., Shi, L., Totzke, K., & Bickmore, T. (2015). Social support agents for
+older adults: Longitudinal affective computing in the home. Journal on
+Multimodal User Interfaces, 9(1), 79–88. https://doi.org/10.1007/s12193-
+014-0157-0.
+Russell, D., Peplau, L. A., & Cutrona, C. E. (1980). The revised UCLA loneliness
+scale: Concurrent and discriminant validity evidence. Journal of Personality
+and Social Psychology, 39(3), 472–480. https://doi.org/10.1037/0022-3514.39.
+3.472.
+Russell, D. W. (1996). UCLA loneliness scale (version 3): Reliability, validity,
+and factor structure. Journal of Personality Assessment, 66(1), 20–40. https://
+doi.org/10.1207/s15327752jpa6601_2.
+Santini, Z. I., Jose, P. E., York Cornwell, E., Koyanagi, A., Nielsen, L., Hinrichsen,
+C., Meilstrup, C., Madsen, K. R., & Koushede, V. (2020). Social disconnect-
+edness, perceived isolation, and symptoms of depression and anxiety among
+older Americans (NSHAP): A longitudinal mediation analysis. The Lancet
+Public Health, 5(1), e62–e70. https://doi.org/10.1016/S2468-2667(19)30230-0.
+Sha, S., Loveys, K., Qualter, P., Shi, H., Krpan, D., & Galizzi, M. (2024). Efficacy
+of relational agents for loneliness across age groups: A systematic review and
+meta-analysis. BMC Public Health, 24(1), 1802. https://doi.org/10.1186/
+s12889-024-19153-x.
+Suzuki, M., Kanamori, M., & Ueda, M. (2005). Robot therapy for elderly people
+with dementia in a care facility: A study using Ifbot. Gerontology: New
+Horizon, 17(4), 392–399.
+Tanaka, M., Ishii, A., Yamano, E., Ogikubo, H., Okazaki, M., Kamimura, K.,
+Konishi, Y., Emoto, S., & Watanabe, Y. (2012). Effect of a human-type
+communication robot on cognitive function in elderly women living alone.
+Medical Science Monitor, 18(9), CR550–CR557. https://doi.org/10.12659/
+MSM.883350.
+Teo, J. Z. T., Yoong, S. Q., Chan, Y. X., & Jiang, Y. (2025). The effects of
+commercial conversational agents on older adults’ mental health: A scoping
+review. Journal of the American Medical Directors Association, 26(6), 105523.
+https://doi.org/10.1016/j.jamda.2025.105523.
+Teo, R. H., Cheng, W. H., Cheng, L. J., Lau, Y., & Lau, S. T. (2023). Global
+prevalence of social isolation among community-dwelling older adults: A
+systematic review and meta-analysis. Archives of Gerontology and Geriatrics,
+107, 104904. https://doi.org/10.1016/j.archger.2022.104904.
+United Nations. (2020). World population ageing 2020 highlights.
+Wang, Y., & Li, S. (2024). Tech vs. tradition: ChatGPT and mindfulness in
+enhancing older adults’ emotional health. Behavioral Sciences (Basel, Switz-
+erland), 14(10). https://doi.org/10.3390/bs14100923.
+Welivita, A., & Pu, P. (2024). Is ChatGPT more empathetic than humans?
+(No. arXiv:2403.05572). arXiv. https://doi.org/10.48550/arXiv.2403.05572
+World Health Organization. (2024). WHO commission on social connection.
+https://www.who.int/groups/commission-on-social-connection
+Yan, C., Johnson, K., & Jones, V. K. (2024). The impact of interaction time and
+verbal engagement with personal voice assistants on alleviating loneliness
+among older adults: An exploratory study. International Journal of Environ-
+mental Research and Public Health, 21(1), 100. https://doi.org/10.3390/
+ijerph21010100.
+Yen, H.-Y., Huang, C. W., Chiu, H.-L., & Jin, G. (2024). The effect of social
+robots on depression and loneliness for older residents in long-term care
+facilities: A meta-analysis of randomized controlled trials. Journal of the
+American Medical Directors Association, 25(6), 104979. https://doi.org/
+10.1016/j.jamda.2024.02.017.
+Yesavage, J. A., Brink, T. L., Rose, T. L., Lum, O., Huang, V., Adey, M., & Leirer,
+V. O. (1982). Development and validation of a geriatric depression screening
+scale: A preliminary report. Journal of Psychiatric Research, 17(1), 37–49.
+https://doi.org/10.1016/0022-3956(82)90033-4.
+Yu, C., Sommerlad, A., Sakure, L., & Livingston, G. (2022). Socially assistive
+robots for people with dementia: Systematic review and meta-analysis of
+feasibility, acceptability and the effect on cognition, neuropsychiatric symp-
+toms and quality of life. Ageing Research Reviews, 78, 101633. https://doi.
+org/10.1016/j.arr.2022.101633.
+Zhang, Q., Wong, A. K. C., & Bayuo, J. (2024). The Role of Chatbots in
+Enhancing Health Care for Older Adults: A Scoping Review. Journal of the
+American
+Medical
+Directors
+Association,
+25(9),
+105108.
+https://doi.
+org/10.1016/j.jamda.2024.105108.
+12
+Yuto Satake et al.

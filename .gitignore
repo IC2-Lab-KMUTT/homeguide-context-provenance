@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.xdv
+.DS_Store

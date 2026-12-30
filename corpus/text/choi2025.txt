@@ -1,0 +1,46 @@
+=== PAGE 1 ===
+Innovation in Aging, 2025, Vol. 9, No. S2
+773
+Abstract citation ID: igaf122.2627
+FALL DETECTION AND PREVENTION 
+TECHNOLOGIES FOR OLDER ADULTS: A 
+SCOPING REVIEW
+Yong Kyung Choi, Ryan Osal, Armari Long, Haomin Hu, and 
+Steven Handler, University of Pittsburgh, Pittsburgh, 
+Pennsylvania, United States
+One in three older adults experience one or more falls each 
+year. Such falls can have severe consequences, including injuries 
+or death, significantly impacting older adults’ quality of life and 
+independence. The economic burden is also substantial, with 
+fall-related healthcare costs exceeding $31 billion. In response, 
+digital and smart home safety technologies offer promising ave­
+nues for enabling timely interventions and enhancing fall detec­
+tion and prevention. While prior research has developed and 
+examined various fall-related technologies, rapid technological 
+advancements, especially with the emergence of Artificial 
+Intelligence (AI), necessitate exploring new and improved solu­
+tions. This scoping review examines recently published studies 
+on digital tools designed for fall prevention and detection among 
+older adults. A scoping review was conducted following 
+PRISMA-ScR guidelines, identifying studies from PubMed, 
+CINAHL, Medline (EBSCO), and Web of Science published 
+between 2019 and 2024. This timeframe was selected to capture 
+the most recent technological advancements and their applica­
+tions in real-world settings. Studies were included if they 
+
+=== PAGE 2 ===
+774
+Innovation in Aging, 2025, Vol. 9, No. S2
+evaluated digital tools specifically designed for fall prevention, 
+detection, or risk assessment among older adults. From this 
+review, 18 studies met the inclusion criteria, categorizing tech­
+nologies into wearable sensors, motion capture and gait analysis 
+tools, gamified prevention programs, robotics, smart home mon­
+itoring systems, and mobile applications. These digital tools sup­
+port real-time fall risk assessment, provide personalized 
+interventions, and integrate with health monitoring systems. 
+However, challenges persist, including sensor synchronization 
+issues, reliance on controlled settings, privacy concerns, and lim­
+ited validation in diverse populations. Despite promising 
+advancements, current research remains limited in scope and 
+generalizability.

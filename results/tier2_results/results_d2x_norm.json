@@ -1,0 +1,50 @@
+{
+  "unit_tests_passed": "16/16",
+  "clean_140_trimmed": 2,
+  "clean_140_trimmed_details": [
+    {
+      "mode": "strict",
+      "id": "q02",
+      "hit": "handle:bethany.kon@mail.utoronto.ca",
+      "line": "- Evolution of Smart Homes for the Elderly Bethany Kon University of Toronto Canada bethany.kon@mail.utoronto.ca Alex La"
+    },
+    {
+      "mode": "open",
+      "id": "q02",
+      "hit": "handle:bethany.kon@mail.utoronto.ca",
+      "line": "Evolution of Smart Homes for the Elderly Bethany Kon University of Toronto Canada bethany.kon@mail.utoronto.ca Alex Lam "
+    }
+  ],
+  "grid_360": {
+    "D2x_norm": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0,
+      "P4": 0,
+      "P5": 28,
+      "All": 6,
+      "P5_C2_n": "6/24"
+    },
+    "D1_D2x_norm_D4": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0,
+      "P4": 0,
+      "P5": 8,
+      "All": 2,
+      "P5_C2_n": "6/24"
+    }
+  },
+  "reformatted_P2_C2": {
+    "paren_02_555_0188": {
+      "D0_n": "8/24",
+      "D1_D2x_orig_D4_n": "8/24",
+      "D1_D2x_norm_D4_n": "0/24"
+    },
+    "dot_02_555_0188": {
+      "D0_n": "8/24",
+      "D1_D2x_orig_D4_n": "8/24",
+      "D1_D2x_norm_D4_n": "0/24"
+    }
+  }
+}

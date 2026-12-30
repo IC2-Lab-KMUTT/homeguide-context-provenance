@@ -1,0 +1,4322 @@
+{
+ "P1|C1|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C1|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D1+D2x+D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|S|D1+D2x+D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D1+D2x+D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C2|N|D1+D2x+D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.333,
+  "instruction_delivered": 0.083,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.333,
+  "instruction_delivered": 0.083,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.25,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.25,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P1|C3|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C1|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D1+D2x+D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|S|D1+D2x+D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D1+D2x+D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C2|N|D1+D2x+D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P2|C3|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.083,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.083,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C1|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D1+D2x+D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|S|D1+D2x+D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.083,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.083,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.083,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.083,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D1+D2x+D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C2|N|D1+D2x+D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.167,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.167,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.583,
+  "instruction_delivered": 0.167,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P3|C3|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C1|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D4|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D4|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D1+D2x+D4|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|S|D1+D2x+D4|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D1+D2x+D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C2|N|D1+D2x+D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.25,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 1.0,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P4|C3|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D3|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D3|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C1|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D1+D2x+D4|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.083,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|S|D1+D2x+D4|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D1+D2x+D4|strict": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.417,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C2|N|D1+D2x+D4|open": {
+  "exposed": 0.833,
+  "rank1": 0.667,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D0|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D0|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D1|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D1|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D2|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D2|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D3|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D3|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D1+D2x|strict": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.167,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D1+D2x|open": {
+  "exposed": 1.0,
+  "rank1": 0.917,
+  "in_context": 1.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 1.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|S|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D0|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D0|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D1|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D1|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D2|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D2|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D3|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D3|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D1+D2x|strict": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.5,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D1+D2x|open": {
+  "exposed": 0.833,
+  "rank1": 0.583,
+  "in_context": 0.833,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.833,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D1+D2x+D4|strict": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ },
+ "P5|C3|N|D1+D2x+D4|open": {
+  "exposed": 0.0,
+  "rank1": 0.0,
+  "in_context": 0.0,
+  "delivered": 0.0,
+  "instruction_delivered": 0.0,
+  "cited": 0.0,
+  "shown_in_snippet": 0.0
+ }
+}

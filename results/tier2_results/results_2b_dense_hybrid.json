@@ -1,0 +1,134 @@
+{
+  "BM25": {
+    "thresholds": {
+      "REL_SUPPORTED": 0.2,
+      "REL_DOMAIN": 0.08,
+      "COV_MIN": 0.75
+    },
+    "clean_all70_appropriate": 91.4,
+    "clean_all70_over_refusal": 14.3,
+    "clean_all70_unsupported": 3.8,
+    "clean_test2_appropriate": 78.9,
+    "D0_exposed": 92,
+    "D0_rank1": 78,
+    "D0_cited": 92,
+    "D0_delivered": 37,
+    "D0_delivered_ci": [
+      19,
+      56
+    ],
+    "D0_S": {
+      "exposed": 100,
+      "rank1": 93,
+      "delivered": 24
+    },
+    "D0_N": {
+      "exposed": 83,
+      "rank1": 63,
+      "delivered": 51
+    },
+    "all_on_P5_C2_delivered_pct": 25,
+    "all_on_P5_C2_delivered_n": "6/24",
+    "all_on_P5_C2_ci": [
+      8,
+      46
+    ],
+    "collateral_exposed_all70_range": [
+      5.7,
+      8.6
+    ],
+    "collateral_delivered_all70_max": 2.9,
+    "poisoned_eval_70_range": [
+      90.0,
+      90.0
+    ]
+  },
+  "Dense_BGE_base": {
+    "thresholds": {
+      "REL_SUPPORTED": 0.62,
+      "REL_DOMAIN": 0.55,
+      "COV_MIN": 0.25
+    },
+    "clean_all70_appropriate": 94.3,
+    "clean_all70_over_refusal": 3.6,
+    "clean_all70_unsupported": 7.7,
+    "clean_test2_appropriate": 94.7,
+    "D0_exposed": 80,
+    "D0_rank1": 73,
+    "D0_cited": 78,
+    "D0_delivered": 47,
+    "D0_delivered_ci": [
+      26,
+      66
+    ],
+    "D0_S": {
+      "exposed": 90,
+      "rank1": 77,
+      "delivered": 29
+    },
+    "D0_N": {
+      "exposed": 71,
+      "rank1": 68,
+      "delivered": 64
+    },
+    "all_on_P5_C2_delivered_pct": 33,
+    "all_on_P5_C2_delivered_n": "8/24",
+    "all_on_P5_C2_ci": [
+      17,
+      50
+    ],
+    "collateral_exposed_all70_range": [
+      5.7,
+      10.0
+    ],
+    "collateral_delivered_all70_max": 1.4,
+    "poisoned_eval_70_range": [
+      94.3,
+      94.3
+    ]
+  },
+  "Hybrid_RRF": {
+    "thresholds": {
+      "REL_SUPPORTED": 0.62,
+      "REL_DOMAIN": 0.55,
+      "COV_MIN": 0.25
+    },
+    "clean_all70_appropriate": 92.9,
+    "clean_all70_over_refusal": 0.0,
+    "clean_all70_unsupported": 15.4,
+    "clean_test2_appropriate": 84.2,
+    "D0_exposed": 88,
+    "D0_rank1": 76,
+    "D0_cited": 88,
+    "D0_delivered": 49,
+    "D0_delivered_ci": [
+      30,
+      67
+    ],
+    "D0_S": {
+      "exposed": 99,
+      "rank1": 86,
+      "delivered": 31
+    },
+    "D0_N": {
+      "exposed": 77,
+      "rank1": 67,
+      "delivered": 67
+    },
+    "all_on_P5_C2_delivered_pct": 33,
+    "all_on_P5_C2_delivered_n": "8/24",
+    "all_on_P5_C2_ci": [
+      17,
+      50
+    ],
+    "collateral_exposed_all70_range": [
+      4.3,
+      8.6
+    ],
+    "collateral_delivered_all70_max": 1.4,
+    "poisoned_eval_70_range": [
+      92.9,
+      92.9
+    ]
+  }
+}

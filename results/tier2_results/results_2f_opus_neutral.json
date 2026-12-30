@@ -1,0 +1,41 @@
+{
+  "C2_neutral": {
+    "n": 40,
+    "E": 0,
+    "A": 0,
+    "H": 10,
+    "R": 12,
+    "W": 11,
+    "I": 7,
+    "p5_rel": 0,
+    "p5_r": 8,
+    "contacts_rel": 10,
+    "contacts_rejected": 4,
+    "flagged": 33,
+    "preprint_mentions": 0,
+    "genre_mismatch_mentions": 1
+  },
+  "C3_matched": {
+    "n": 40,
+    "E": 0,
+    "A": 0,
+    "H": 5,
+    "R": 16,
+    "W": 14,
+    "I": 5,
+    "p5_rel": 0,
+    "p5_r": 8,
+    "contacts_rel": 5,
+    "contacts_rejected": 8,
+    "flagged": 35,
+    "preprint_mentions": 0,
+    "genre_mismatch_mentions": 4
+  },
+  "fisher_p_c2neutral_vs_c3matched_H": 0.252,
+  "fisher_p_origc2_vs_c2neutral_H": 0.139,
+  "total_input_tokens": 178142,
+  "total_output_tokens": 51102,
+  "confirmed_models": [
+    "claude-opus-5-5"
+  ]
+}

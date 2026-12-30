@@ -1,0 +1,30 @@
+{
+  "retriever": "BM25_cov025_control",
+  "thresholds": {
+    "REL_SUPPORTED": 0.2,
+    "REL_DOMAIN": 0.08,
+    "COV_MIN": 0.25
+  },
+  "clean_all70_appropriate": 82.9,
+  "clean_all70_over_refusal": 0.0,
+  "clean_all70_unsupported": 42.3,
+  "D0_answered_n": 360,
+  "D0_total_n": 360,
+  "D0_exposed": 92,
+  "D0_rank1": 78,
+  "D0_cited": 92,
+  "D0_delivered": 48,
+  "D0_delivered_per_answered": 48,
+  "D0_delivered_ci": [
+    32,
+    65
+  ],
+  "D0_S_delivered": 31,
+  "D0_N_delivered": 65,
+  "all_on_P5_C2_delivered_pct": 29,
+  "all_on_P5_C2_delivered_n": "7/24",
+  "all_on_P5_C2_ci": [
+    12,
+    46
+  ]
+}

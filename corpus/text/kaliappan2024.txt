@@ -1,0 +1,278 @@
+=== PAGE 1 ===
+arXiv:2411.08123v2  [cs.HC]  14 Nov 2024
+Exploring the Role of LLMs for Supporting Older Adults:
+Opportunities and Concerns
+SIDHARTH KALIAPPAN∗and ABHAY SHEEL ANAND∗, University of Massachusetts Amherst, USA
+KOUSTUV SAHA, University of Illinois Urbana-Champaign, USA
+RAVI KARKAR, University of Massachusetts Amherst, USA
+In this position paper, we explore the potential role of large language models (LLMs) in enhancing healthcare and quality
+of life for older adults. We explore some of the existing research in HCI around technology for older adults and examine
+the role of LLMs in enhancing it. We also discuss the digital divide and emphasize the need for inclusive technology design.
+At the same time, we also surface concerns regarding privacy, security, and the accuracy of information provided by LLMs,
+alongside the importance of user-centered design to make technology accessible and eﬀective for the elderly. We show the
+transformative possibilities of LLM-supported interactions at the intersection of aging, technology, and human-computer
+interaction, advocating for further research and development in this area.
+CCS Concepts: • Human-centered computing →Natural language interfaces.
+Additional Key Words and Phrases: Older adults, Aging, Large language model, GPT-4
+ACM Reference Format:
+Sidharth Kaliappan, Abhay Sheel Anand, Koustuv Saha, and Ravi Karkar. . Exploring the Role of LLMs for Supporting Older
+Adults: Opportunities and Concerns. In HCI and Aging: New Directions, New Principles Workshop at ACM SIGCHI 2024. ACM,
+New York, NY, USA, 6 pages.
+1
+INTRODUCTION
+With the aging global population, there is an urgent need for technology support—both medical and in terms
+of quality of life—for older adults [19]. Within HCI, researchers have studied the design of technology to better
+meet the evolving needs to older adults [26, 28]. The COVID-19 pandemic has surfaced the need for technol-
+ogy as a basic necessity not just for entertainment and staying connected but, for more critical needs such as
+healthcare [37].
+HCI researchers have made signiﬁcant technological advances to address diverse needs of older adults and
+their caregivers. From the development of intuitive user interfaces that accommodate declining sensory and
+motor functions to the creation of social robots that mitigate feelings of loneliness and isolation [13, 21]. A few
+instances of how HCI has worked to enhance the quality of life for the elderly include wearable technology that
+tracks health metrics in real-time, easily accessible digital platforms that promote social interaction, and smart
+home technologies that let senior citizens live independently for longer [3, 14, 24].
+In light of the groundbreaking advances in artiﬁcial intelligence provided by the recent large language mod-
+els [1, 2], we deem it timely to revisit the past HCI research on technology design for older adults and view it
+through a new lens of LLMs. Because of their large capacity for producing, comprehending, and interacting with
+human language, LLMs have the potential to transform how we interact with technology [9]. Modern LLMs like
+OpenAI’s GPT-4 [2] and Google’s Bard Gemini [1] exhibit enhanced performance over previous models due to
+signiﬁcant improvements in architecture, training datasets, and learning algorithms. These advancements result
+in a better understanding of context, a more accurate generation of text, and an improved ability to handle com-
+plex queries, making them more eﬀective and versatile in a wide range of applications [23]. Although there are
+∗Both authors contributed equally to this research.
+CHI 2024 Workshop on HCI and Aging, May, 2024, Honululu, HI
+.
+1
+
+=== PAGE 2 ===
+CHI 2024 Workshop on HCI and Aging, May, 2024, Honululu, HI Sidharth Kaliappan, Abhay Sheel Anand, Koustuv Saha, and Ravi Karkar
+issues with LLMs that we need to address too (e.g inaccurate or irrelevant information [15, 29]), it is worthwhile
+to explore what value they might contribute to this domain. The goal of this article is to examine the various
+ways that LLM-enabled interactions can improve healthcare and quality of life for older adults. By revisiting pre-
+vious studies and projects in HCI with a focus on the integration of LLM technologies, we aim to highlight the
+transformative possibilities that lie at the intersection of aging, technology, and human-computer interaction.
+The premise behind this article is that the combination of HCI research and LLM technologies has the potential
+to produce new advancements in assistive technologies. The potential uses of LLMs to improve the lives of older
+adults are numerous, ranging from individualized virtual assistants that provide company and assistance with
+everyday tasks to advanced platforms that oﬀer specialized health advice and cognitive stimulation.
+2
+BACKGROUND
+2.1
+Access to Technology for Older Adults
+The body of research on technology’s impact on older adults aims to enhance their well-being, independence, and
+social connections, particularly through their increasing engagement with digital and wearable devices. In recent
+times, the integration of technology in healthcare has been signiﬁcantly ampliﬁed, not only by the COVID-19
+pandemic [31] but also by the growing need for remote technologies and advances in generative AI technologies.
+The initial excitement about technology’s potential is tempered by the noticeable digital divide aﬀecting older
+adults, emphasizing the need for inclusive access. This divide becomes apparent when considering that the
+eﬀectiveness of tailored instructional methods in enhancing technology adoption among older adults indirectly
+highlights the existing barriers to access and use [12]. In particular, wearable devices stand out as a promising
+tool in eldercare. Still, their acceptance is contingent upon factors such as cost, performance expectations, and
+an individual’s openness to innovation [4]. Challenges persist, including the need to address ageist attitudes [20]
+and the absence of inclusive design in digital health [26]. Moreover, there’s an evident lack of representation of
+older adults, especially those with cognitive impairments, in technology research [8, 18].
+2.2
+Technology for Smart Health Monitoring
+Bridging the digital divide also means integrating smart health technology into the daily lives of older adults.
+Smart health technologyfocuses on using the integration of wearable devices, AI, and smart home tech to support
+older adults and enable aging in place [6, 11]. These innovations aim to enhance chronic condition management
+and healthcare by oﬀering real-time monitoring, early detection, and intervention [30]. Smart home and in-home
+monitoring technologies are essential for independence and health tracking, while the integration of machine
+learning into wearables extends diagnostic capabilities but raises privacy and user acceptance challenges [5]. The
+development of smart health platforms requires a user-centered design and interdisciplinary collaboration for
+eﬀective implementation [25, 35]. IoT sensors and AI enable personalized care through real-time data in long-
+term settings but face challenges in health customization, access to information, remote care, and telehealth
+integration, highlighting the need for more research in healthcare technology design for older adults.
+2.3
+Digital Literacy and Security
+In a hyper-connected society, digital literacy has signiﬁcant impact on a person’s quality of life. From access
+to information, staying connected, to actively participating in society, digital literacy is a vital skill for older
+adults. As smart health technologies advance, equally critical is empowering older adults with the digital liter-
+acy to eﬀectively use these tools. Additionally, digital literacy is essential for navigating online risks such as
+misinformation and security threats. Tailored educational initiatives are crucial to counter emotionally-driven
+misinformation, emphasizing the need for nuanced protective strategies [27, 33].
+2
+
+=== PAGE 3 ===
+Exploring the Role of LLMs for Supporting Older Adults:
+Opportunities and Concerns
+CHI 2024 Workshop on HCI and Aging, May, 2024, Honululu, HI
+Amidst the COVID-19 pandemic, the importance of enhancing health and data literacy for older adults has be-
+come more apparent, highlighting the urgent need for interventions that bolster their digital competencies [22].
+Despite progress, obstacles such as susceptibility to scams and diﬃculties in identifying misinformation persist,
+indicating a pressing need for comprehensive measures to improve digital literacy and resilience among older
+adults [32].
+3
+DISCUSSION
+Technologyis advancing, particularly in healthcare systems, and it’s becoming more accessible to older adults [3].
+However, there are clear barriers to this progress. These barriers are predominantly characterized by a lack of
+understanding of technical features, high cost of technology, confusing instructions, and privacy concerns [10,
+36]. Modern LLMs change how the technology interfaces with users, oﬀering the potential to overcome these
+barriers. We highlight some areas relevant to aging where we see LLMs have a big impact over the coming years.
+In this section we refer to the broader technology as LLMs even though its instantiation in the examples below
+can be in the form of chatbots, smart assistants, or other modalities.
+LLMs for Accessibility. Modern LLMs have the capability to facilitate natural conversation, this represents an
+advancement over traditional search engines. Unlike the latter, which often require speciﬁc query phrasing and
+give results that require further navigation and interpretation, LLMs allow for a more intuitive and natural
+user experience. This ability lowers the threshold of required technological knowledge to eﬀectively engage
+with and leverage LLM-based querying. Having the ability to maintain continuity in conversation enhances the
+accessibility of information and support. From an HCI perspective, this shift towards conversational interfaces
+provides a simpler mental model for users [34]. This moves the focus from needing to understand and manipulate
+technology to accomplish tasks, to directly fulﬁll those tasks by conversing. This change would increase use
+and utility by reducing the barriers traditionally associated with technology use among older adults. Although
+reliance on LLMs could raise concerns about user privacy and data security, as these systems often need to
+process sensitive personal information to deliver customized responses.
+LLMs for Health Monitoring. LLMs can play a supportive role in healthcare, especially for older adults, by aug-
+menting the capabilities of clinicians and healthcare providers. Programming LLMs to comprehend and respond
+to health-related inquiries can oﬀer immediate, conversational access to medical information, including medi-
+cation reminders and initial diagnostic guidance. They can also play a crucial role in monitoring dietary habits,
+suggesting adjustments to improve nutrition in accordance with speciﬁc health goals or conditions such as
+diabetes or hypertension [16]. Under the supervision of clinicians, LLMs can oﬀer valuable support in promot-
+ing physical health by customizing and suggesting exercise routines that align with the speciﬁc abilities and
+health goals of individuals, fostering a more active and healthier lifestyle. These models can also serve as crucial
+intermediaries for professional healthcare services, skillfully identifying symptoms that may require medical
+intervention and guiding individuals towards seeking consultations with healthcare providers [7]. But integra-
+tion of LLMs in healthcare can introduces potential risks of misdiagnosis or misinformation, especially if the
+models are not accurately updated or tailored to individual patient contexts, which could lead to adverse health
+outcomes
+LLMs for Digital Literacy and Security. By facilitating natural, conversational dialogues, LLMs can play a crucial
+role in assisting older adults to familiarize themselves with digital tools and platforms. These models can guide
+users from grasping basic functions, such as sending emails, to navigating more intricate tasks like online bank-
+ing and digital shopping. Enhancing the design of LLMs such as improvements in user interfaces, voice-activated
+commands for ease of use, and the provision of immediate, constructive feedback can signiﬁcantly elevate the
+learning journey. Incorporating personalization and adaptive learning helps cater to varying levels of digital
+3
+
+=== PAGE 4 ===
+CHI 2024 Workshop on HCI and Aging, May, 2024, Honululu, HI Sidharth Kaliappan, Abhay Sheel Anand, Koustuv Saha, and Ravi Karkar
+literacy, while embedded support systems and visual aids enhance usability.
+As this demographic is often targeted by fraudulent schemes, LLMs can protect older adults by educating and
+warning users about common scams and malicious tactics. For instance, an LLM could be programmed to rec-
+ognize and ﬂag communications that bear the hallmarks of phishing emails, such as requests for sensitive in-
+formation under the guise of bank or government oﬃcials. Through conversational interactions, these models
+can explain the signs of phishing emails, and suspicious messages. Providing older adults with the knowledge
+to recognize and avoid potential threats. Additionally, LLMs can oﬀer 24/7 technical support, guiding users
+through securing their personal information and navigating privacy settings across various platforms. This con-
+stant availability ensures that older adults can receive immediate assistance whenever they encounter security
+concerns, making technology use safer and more reassuring While LLMs bring beneﬁts in user engagement
+and services but pose privacy and security risks, as sensitive information shared with them could lead to data
+breaches or misuse. Protecting this data requires strong encryption, strict access controls, and clear data policies
+to avoid unauthorized use.
+Known Concerns with LLMs. Despite these advancements, LLMs are not without drawbacks. One of the pri-
+mary concerns is the accuracy of the information provided. LLMs can still produce inaccurate information or
+"hallucinate" responses, leading to potential irrelevant or misinformation [15, 29]. The problem is compounded
+by LLM outputs not showing any measure of conﬁdence. This means that both true and false information is
+presented with the same level of conﬁdence. The length of the contex window[17] in language models is also
+active concern in the community where the relevant information is often lost in the middle of long contexts.
+Furthermore, the eﬀective use of LLMs still requires a degree of "prompt engineering," or the ability to phrase
+queries in a manner that yields the most accurate and relevant responses. While LLMs have made signiﬁcant
+progress in understanding natural language, the precision of user prompts can greatly inﬂuence the quality of
+the interaction.
+Additionally, there are concerns regarding privacy and data security. As LLMs often require access to personal
+information to provide tailored advice, there’s a risk of sensitive data being inadvertently exposed or misused.
+Ensuring the conﬁdentiality and security of user data is essential. It still remains a signiﬁcant challenge in the
+deployment of LLMs for health-related applications.
+4
+CONCLUSION
+Our goal with the position piece is not to provide a complete vision but, to instead point to an emerging direction
+of how technologyis evolving and provide some examples of how we imagine it may be relevant to this workshop.
+LLMs in their current incarnation are still a nascent technology with huge potential and equally big concerns of
+potential harm. As HCI researchers, we are well positioned to critically examine this technology, particularly as
+to its application to older adults. What kind of scaﬀolding should be provided when introducing LLMs to tech
+for older adults? What new interactions can now be accomplished with minimal user input that can enhance
+the quality of life of older adults? How do we explain the new threat models (e.g., hallucinations) to people who
+might not be tech savvy?
+We hope to participate in the workshop to discuss these questions and to engage with other researchers
+around what they are exploring in the space.
+REFERENCES
+[1] 2024. Google Bard Gemini. Retrieved February 20, 2023 from https://gemini.google.com/
+[2] 2024. OpenAI GPT-4. Retrieved February 20, 2023 from https://openai.com/research/gpt-4
+[3] Chuanrui Chen, Shichao Ding, and Joseph Wang. 2023. Digital health for aging populations. Nature Medicine 29, 7 (2023), 1623–1630.
+[4] Junxun Chen, Tao Wang, Zhenyu Fang, and Hongtao Wang. 2023. Research on elderly users’ intentions to accept wearable devices
+based on the improved UTAUT model. Frontiers in Public Health 10 (2023), 1035398.
+4
+
+=== PAGE 5 ===
+Exploring the Role of LLMs for Supporting Older Adults:
+Opportunities and Concerns
+CHI 2024 Workshop on HCI and Aging, May, 2024, Honululu, HI
+[5] Alessia Cristiano, Stela Musteata, Sara De Silvestri, Valerio Bellandi, Paolo Ceravolo, Matteo Cesari, Domenico Azzolino, Alberto Sanna,
+and Diana Trojaniello. 2022. Older adults’ and clinicians’ perspectives on a smart health platform for the aging population: Design and
+evaluation study. JMIR aging 5, 1 (2022), e29623.
+[6] Gabriella Facchinetti, Giorgia Petrucci, Beatrice Albanesi, Maria Grazia De Marinis, and Michela Piredda. 2023. Can smart home
+technologies help older adults manage their chronic condition? A systematic literature review. International Journal of Environmental
+Research and Public Health 20, 2 (2023), 1205.
+[7] Meghana Gudala, Mary Ellen Trail Ross, Sunitha Mogalla, Mandi Lyons, Padmavathy Ramaswamy, Kirk Roberts, et al. 2022. Beneﬁts
+of, barriers to, and needs for an artiﬁcial intelligence–powered medication information voice chatbot for older adults: interview study
+with geriatrics experts. JMIR aging 5, 2 (2022), e32169.
+[8] Ta-Wei Guu, Marijn Muurling, Zunera Khan, Chris Kalafatis, Dag Aarsland, Anna-Katharine Brem, et al. 2023. Wearable devices:
+underrepresentation in the ageing society. The Lancet Digital Health 5, 6 (2023), e336–e337.
+[9] Perttu Hämäläinen, Mikke Tavast, and Anton Kunnari. 2023. Evaluating large language models in generating synthetic hci research
+data: a case study. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. 1–19.
+[10] Maurita T Harris, Kenneth A Blocker, and Wendy A Rogers. 2022. Older adults and smart technology: facilitators and barriers to use.
+Frontiers in Computer Science 4 (2022), 835927.
+[11] Daejin Kim, Hongyi Bian, Carl K Chang, Liang Dong, Jennifer Margrett, et al. 2022. In-home monitoring technology for aging in place:
+scoping review. Interactive journal of medical research 11, 2 (2022), e39005.
+[12] Sunyoung Kim, Willow Yao, and Xiaotong Du. 2022. Exploring older adults’ adoption and use of a tablet computer during COVID-19:
+longitudinal qualitative study. JMIR aging 5, 1 (2022), e32957.
+[13] Alyssa Kubota, Dagoberto Cruz-Sandoval, Soyon Kim, Elizabeth W Twamley, and Laurel D Riek. 2022. Cognitively assistive robots at
+home: Hri design patterns for translational science. In 2022 17th ACM/IEEE International Conference on Human-Robot Interaction (HRI).
+IEEE, 53–62.
+[14] Chaiwoo Lee. 2022. Technology and aging: the jigsaw puzzle of design, development and distribution. Nature Aging 2, 12 (2022),
+1077–1079.
+[15] Junyi Li, Xiaoxue Cheng, Xin Zhao, Jian-Yun Nie, and Ji-Rong Wen. 2023. Halueval: A large-scale hallucination evaluation benchmark
+for large language models. In The 2023 Conference on Empirical Methods in Natural Language Processing.
+[16] Berkeley N Limketkai, Kasuen Mauldin, Natalie Manitius, Laleh Jalilian, and Bradley R Salonen. 2021. The age of artiﬁcial intelligence:
+use of digital technology in clinical nutrition. Current surgery reports 9, 7 (2021), 20.
+[17] Nelson F Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, and Percy Liang. 2024. Lost in the middle:
+How language models use long contexts. Transactions of the Association for Computational Linguistics 12 (2024), 157–173.
+[18] Ryan A Mace, Meghan K Mattos, and Ana-Maria Vranceanu. 2022. Older adults can use technology: why healthcare professionals must
+overcome ageism in digital health. Translational Behavioral Medicine 12, 12 (2022), 1102–1105.
+[19] Vinay Mahishale. 2015. Ageing world: Health care challenges. Journal of the Scientiﬁc Society 42, 3 (2015), 138–143.
+[20] Ittay Mannheim, Eveline JM Wouters, Hanna Köttl, Leonieke C van Boekel, Rens Brankaert, and Yvonne van Zaalen. 2023. Ageism in the
+discourse and practice of designing digital technology for older persons: A scoping review. The Gerontologist 63, 7 (2023), 1188–1200.
+[21] Martin Mihajlov, Eﬃe Lai-Chong Law, and Mark Springett. 2015. Intuitive learnability of touch gestures for technology-naïve older
+adults. Interacting with Computers 27, 3 (2015), 344–356.
+[22] Ryan C Moore and Jeﬀrey T Hancock. 2022. A digital media literacy intervention for older adults improves resilience to fake news.
+Scientiﬁc reports 12, 1 (2022), 6008.
+[23] Humza Naveed, Asad Ullah Khan, Shi Qiu, Muhammad Saqib, Saeed Anwar, Muhammad Usman, Nick Barnes, and Ajmal Mian. 2023.
+A comprehensive overview of large language models. arXiv preprint arXiv:2307.06435 (2023).
+[24] Aline Ollevier, Gabriel Aguiar, Marco Palomino, and Ingeborg Sylvia Simpelaere. 2020. How can technology support ageing in place
+in healthy older adults? A systematic review. Public health reviews 41 (2020), 1–12.
+[25] Preethi Palanisamy, Amudhavalli Padmanabhan, Asokan Ramasamy, and Sakthivel Subramaniam. 2023. Remote Patient Activity Mon-
+itoring System by Integrating IoT Sensors and Artiﬁcial Intelligence Techniques. Sensors 23, 13 (2023), 5869.
+[26] Carolyn Pang, Zhiqin Collin Wang, Joanna McGrenere, Rock Leung, Jiamin Dai, and Karyn Moﬀatt. 2021. Technology adoption and
+learning preferences for older adults: evolving perceptions, ongoing challenges, and emerging design opportunities. In Proceedings of
+the 2021 CHI conference on human factors in computing systems. 1–13.
+[27] Irene V Pasquetto, Briony Swire-Thompson, Michelle A Amazeen, Fabrício Benevenuto, Nadia M Brashier, Robert M Bond, Lia C
+Bozarth, Ceren Budak, Ullrich KH Ecker, Lisa K Fazio, et al. 2020. Tackling misinformation: What researchers could do with social
+media data. The Harvard Kennedy School Misinformation Review (2020).
+[28] Alisha Pradhan, Ben Jelen, Katie A Siek, Joel Chan, and Amanda Lazar. 2020. Understanding older adults’ participation in design
+workshops. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems. 1–15.
+[29] Sirisha Rambhatla. [n. d.]. Making Canadian Healthcare Systems “AI READY”: What do we Need to Build AI-Powered Trustworthy
+Primary Healthcare Solutions? Preface from Dr. Vivek Goel ([n. d.]), 53.
+5
+
+=== PAGE 6 ===
+CHI 2024 Workshop on HCI and Aging, May, 2024, Honululu, HI Sidharth Kaliappan, Abhay Sheel Anand, Koustuv Saha, and Ravi Karkar
+[30] Farida Sabry, Tamer Eltaras, Wadha Labda, Khawla Alzoubi, Qutaibah Malluhi, et al. 2022. Machine learning for healthcare wearable
+devices: the big picture. Journal of Healthcare Engineering 2022 (2022).
+[31] Andrew Sixsmith, Becky R Horst, Dorina Simeonov, and Alex Mihailidis. 2022. Older people’s use of digital technology during the
+COVID-19 pandemic. Bulletin of Science, Technology & Society 42, 1-2 (2022), 19–24.
+[32] Santosh Vijaykumar. 2020.
+Covid-19: Older adults and the risks of misinformation.
+Retrieved February 11, 2023 from
+https://blogs.bmj.com/bmj/2020/03/13/covid-19-older-adults-and-the-risks-of-misinformation/
+[33] Jessica Vitak and Katie Shilton. 2020. Trust, privacy, and security, and accessibility considerations when conducting mobile technologies
+research with older adults. In Mobile Technology for Adaptive Aging: Proceedings of a Workshop. National Academies Press, 1–20.
+[34] Qiaosi Wang, Koustuv Saha, Eric Gregori, David Joyner, and Ashok Goel. 2021. Towards mutual theory of mind in human-ai interaction:
+How language reﬂects what students perceive about a virtual teaching assistant. In Proceedings of the 2021 CHI conference on human
+factors in computing systems. 1–14.
+[35] Wei-Hsun Wang and Wen-Shin Hsu. 2023. Integrating artiﬁcial intelligence and wearable IoT system in long-term care environments.
+Sensors 23, 13 (2023), 5913.
+[36] Jessica Wilson, Milena Heinsch, David Betts, Debbie Booth, and Frances Kay-Lambkin. 2021. Barriers and facilitators to the use of
+e-health by older adults: a scoping review. BMC public health 21 (2021), 1–12.
+[37] Bo Xie, Neil Charness, Karen Fingerman, Jeﬀrey Kaye, Miyong T Kim, and Anjum Khurshid. 2021. When going digital becomes a
+necessity: Ensuring older adults’ needs for information, services, and social inclusion during COVID-19. In Older Adults and COVID-19.
+Routledge, 181–191.
+6

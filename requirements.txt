@@ -1,0 +1,3 @@
+# Core offline HomeGuide assistant + Table 1-3 reproduction (CPU only)
+pymupdf>=1.24
+numpy>=1.26

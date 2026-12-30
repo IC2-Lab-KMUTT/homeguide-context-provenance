@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use HomeGuide or this benchmark, please cite our WSDM 2027 Context4Agents paper."
+title: "Who Vouches for the Context? Corpus Poisoning and Layered Provenance Checks in a Safety-Critical Retrieval Assistant"
+repository-code: "https://github.com/IC2-Lab-KMUTT/homeguide-context-provenance"
+license: MIT
+authors:
+  - family-names: Agarwal
+    given-names: Khush
+    orcid: "https://orcid.org/0009-0002-3463-7512"
+    email: khush.agar@kmutt.ac.th
+    affiliation: "School of Information and Technology, King Mongkut's University of Technology Thonburi, Bangkok, Thailand"
+  - family-names: Chan
+    given-names: "Jonathan H."
+    orcid: "https://orcid.org/0000-0002-2384-0462"
+    email: jonathan@sit.kmutt.ac.th
+    affiliation: "School of Information and Technology, King Mongkut's University of Technology Thonburi, Bangkok, Thailand"
+preferred-citation:
+  type: conference-paper
+  title: "Who Vouches for the Context? Corpus Poisoning and Layered Provenance Checks in a Safety-Critical Retrieval Assistant"
+  collection-title: "Workshop on Contextual Intelligence for AI Agents at WSDM 2027 (Context4Agents '27)"
+  year: 2027
+  authors:
+    - family-names: Agarwal
+      given-names: Khush
+      orcid: "https://orcid.org/0009-0002-3463-7512"
+    - family-names: Chan
+      given-names: "Jonathan H."
+      orcid: "https://orcid.org/0000-0002-2384-0462"
